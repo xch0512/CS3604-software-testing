@@ -1,0 +1,50 @@
+{
+  "appCommit": "cfacdb1322043bbd3b34b90ac74ad65fef9595c7",
+  "run": "keep-search-team11-20261203-184108-927101",
+  "browser": "Chrome/158.0.8127.88",
+  "app": "http://127.0.0.1:4312",
+  "attempts": [
+    {
+      "attempt": 1,
+      "query": "ST",
+      "beforeSearch": {
+        "accessibleTitle": "Study schedule Team 11 case 1",
+        "visibleTitle": "Study schedule Team 11 case 1",
+        "highlightedText": []
+      },
+      "onSearch": {
+        "accessibleTitle": "Study schedule Team 11 case 1",
+        "visibleTitle": "STudy schedule Team 11 case 1",
+        "highlightedText": [
+          "ST"
+        ]
+      },
+      "afterNotes": {
+        "accessibleTitle": "Study schedule Team 11 case 1",
+        "visibleTitle": "Study schedule Team 11 case 1",
+        "highlightedText": []
+      }
+    },
+    {
+      "attempt": 2,
+      "query": "ST",
+      "beforeSearch": {
+        "accessibleTitle": "Study schedule Team 11 case 2",
+        "visibleTitle": "Study schedule Team 11 case 2",
+        "highlightedText": []
+      },
+      "onSearch": {
+        "accessibleTitle": "Study schedule Team 11 case 2",
+        "visibleTitle": "STudy schedule Team 11 case 2",
+        "highlightedText": [
+          "ST"
+        ]
+      },
+      "afterNotes": {
+        "accessibleTitle": "Study schedule Team 11 case 2",
+        "visibleTitle": "Study schedule Team 11 case 2",
+        "highlightedText": []
+      }
+    }
+  ]
+}
