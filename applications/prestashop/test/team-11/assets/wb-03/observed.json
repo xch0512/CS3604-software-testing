@@ -1,0 +1,26 @@
+{
+  "appCommit": "cfacdb1322043bbd3b34b90ac74ad65fef9595c7",
+  "run": "prestashop-checkout-team11-20261203-183901-927152",
+  "browser": "Chrome/158.0.8127.88",
+  "app": "http://127.0.0.1:4315",
+  "attempts": [
+    {
+      "attempt": 1,
+      "orderedProduct": "Hummingbird order-confirmation t-shirt",
+      "referenceFirst": "PS-MUWMMM65770",
+      "referenceSecond": "PS-MUWMMM65770",
+      "orderHistoryRows": [
+        "PS-MUWMMM65770\t2026-10-06\t\n$32.00\n\tPending\t\n\nHummingbird order-confirmation t-shirt\n\nDetails\nReorder\nPDF"
+      ]
+    },
+    {
+      "attempt": 2,
+      "orderedProduct": "Hummingbird order-confirmation t-shirt",
+      "referenceFirst": "PS-MUWMMOLB150",
+      "referenceSecond": "PS-MUWMMOLB150",
+      "orderHistoryRows": [
+        "PS-MUWMMOLB150\t2026-10-06\t\n$32.00\n\tPending\t\n\nHummingbird order-confirmation t-shirt\n\nDetails\nReorder\nPDF"
+      ]
+    }
+  ]
+}

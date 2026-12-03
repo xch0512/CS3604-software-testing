@@ -1,0 +1,46 @@
+{
+  "browser": "Chrome/158.0.8127.88",
+  "app": "http://127.0.0.1:4311",
+  "attempts": [
+    {
+      "attempt": 1,
+      "initialTotal": "$30.00",
+      "beforeBlur": {
+        "quantity": "3",
+        "focused": true,
+        "summaryTotal": "$80.00",
+        "subtotal": "$75.00",
+        "rowSubtotal": "$75.00",
+        "cartCount": "Cart (3)"
+      },
+      "afterBlur": {
+        "quantity": "3",
+        "focused": false,
+        "summaryTotal": "$80.00",
+        "subtotal": "$75.00",
+        "rowSubtotal": "$75.00",
+        "cartCount": "Cart (3)"
+      }
+    },
+    {
+      "attempt": 2,
+      "initialTotal": "$30.00",
+      "beforeBlur": {
+        "quantity": "3",
+        "focused": true,
+        "summaryTotal": "$80.00",
+        "subtotal": "$75.00",
+        "rowSubtotal": "$75.00",
+        "cartCount": "Cart (3)"
+      },
+      "afterBlur": {
+        "quantity": "3",
+        "focused": false,
+        "summaryTotal": "$80.00",
+        "subtotal": "$75.00",
+        "rowSubtotal": "$75.00",
+        "cartCount": "Cart (3)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "appCommit": "cfacdb1322043bbd3b34b90ac74ad65fef9595c7",
+  "batches": [
+    {
+      "run": "prestashop-team11-20261203-182510-262096",
+      "browser": "Chrome/158.0.8127.88",
+      "app": "http://127.0.0.1:4311",
+      "attempts": [
+        {
+          "attempt": 1,
+          "countsBeforeAndAfterAdds": [
+            0,
+            1,
+            1
+          ],
+          "bothSuccessDialogs": true,
+          "cartAfterSecondAdd": {
+            "rowCount": 1,
+            "variant": "Hummingbird cart t-shirt\nSize: M\nColor: White",
+            "unitPrice": "$25.00",
+            "quantity": 1,
+            "rowSubtotal": "$25.00",
+            "itemsSubtotal": "$25.00",
+            "shipping": "$5.00",
+            "total": "$30.00"
+          },
+          "cartAfterIncreaseControl": {
+            "rowCount": 1,
+            "variant": "Hummingbird cart t-shirt\nSize: M\nColor: White",
+            "unitPrice": "$25.00",
+            "quantity": 2,
+            "rowSubtotal": "$50.00",
+            "itemsSubtotal": "$50.00",
+            "shipping": "$5.00",
+            "total": "$55.00"
+          }
+        },
+        {
+          "attempt": 2,
+          "countsBeforeAndAfterAdds": [
+            0,
+            1,
+            1
+          ],
+          "bothSuccessDialogs": true,
+          "cartAfterSecondAdd": {
+            "rowCount": 1,
+            "variant": "Hummingbird cart t-shirt\nSize: M\nColor: White",
+            "unitPrice": "$25.00",
+            "quantity": 1,
+            "rowSubtotal": "$25.00",
+            "itemsSubtotal": "$25.00",
+            "shipping": "$5.00",
+            "total": "$30.00"
+          },
+          "cartAfterIncreaseControl": {
+            "rowCount": 1,
+            "variant": "Hummingbird cart t-shirt\nSize: M\nColor: White",
+            "unitPrice": "$25.00",
+            "quantity": 2,
+            "rowSubtotal": "$50.00",
+            "itemsSubtotal": "$50.00",
+            "shipping": "$5.00",
+            "total": "$55.00"
+          }
+        }
+      ]
+    },
+    {
+      "run": "prestashop-team11-20261203-182630-096637",
+      "browser": "Chrome/158.0.8127.88",
+      "app": "http://127.0.0.1:4311",
+      "attempts": [
+        {
+          "attempt": 1,
+          "countsBeforeAndAfterAdds": [
+            0,
+            1,
+            1
+          ],
+          "bothSuccessDialogs": true,
+          "cartAfterSecondAdd": {
+            "rowCount": 1,
+            "variant": "Hummingbird cart t-shirt\nSize: M\nColor: White",
+            "unitPrice": "$25.00",
+            "quantity": 1,
+            "rowSubtotal": "$25.00",
+            "itemsSubtotal": "$25.00",
+            "shipping": "$5.00",
+            "total": "$30.00"
+          },
+          "cartAfterIncreaseControl": {
+            "rowCount": 1,
+            "variant": "Hummingbird cart t-shirt\nSize: M\nColor: White",
+            "unitPrice": "$25.00",
+            "quantity": 2,
+            "rowSubtotal": "$50.00",
+            "itemsSubtotal": "$50.00",
+            "shipping": "$5.00",
+            "total": "$55.00"
+          }
+        },
+        {
+          "attempt": 2,
+          "countsBeforeAndAfterAdds": [
+            0,
+            1,
+            1
+          ],
+          "bothSuccessDialogs": true,
+          "cartAfterSecondAdd": {
+            "rowCount": 1,
+            "variant": "Hummingbird cart t-shirt\nSize: M\nColor: White",
+            "unitPrice": "$25.00",
+            "quantity": 1,
+            "rowSubtotal": "$25.00",
+            "itemsSubtotal": "$25.00",
+            "shipping": "$5.00",
+            "total": "$30.00"
+          },
+          "cartAfterIncreaseControl": {
+            "rowCount": 1,
+            "variant": "Hummingbird cart t-shirt\nSize: M\nColor: White",
+            "unitPrice": "$25.00",
+            "quantity": 2,
+            "rowSubtotal": "$50.00",
+            "itemsSubtotal": "$50.00",
+            "shipping": "$5.00",
+            "total": "$55.00"
+          }
+        }
+      ]
+    }
+  ]
+}

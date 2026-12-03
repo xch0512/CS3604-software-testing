@@ -1,0 +1,38 @@
+{
+  "appCommit": "cfacdb1322043bbd3b34b90ac74ad65fef9595c7",
+  "run": "prestashop-checkout-team11-20261203-183901-927152",
+  "browser": "Chrome/158.0.8127.88",
+  "app": "http://127.0.0.1:4315",
+  "attempts": [
+    {
+      "attempt": 1,
+      "addressBefore": {
+        "shipping": "Home",
+        "invoice": "Office",
+        "sameAddress": false,
+        "summary": "Order summary\n\nHummingbird order-confirmation t-shirt\n\nSize: M Color: White\n\nQuantity: 1\n\n$27.00\n\nItems subtotal\n$27.00\nShipping cost\n$5.00\nTotal\n$32.00\n\nTotal including tax"
+      },
+      "addressAfter": {
+        "shipping": "Home",
+        "invoice": "Home",
+        "sameAddress": false,
+        "summary": "Order summary\n\nHummingbird order-confirmation t-shirt\n\nSize: M Color: White\n\nQuantity: 1\n\n$27.00\n\nItems subtotal\n$27.00\nShipping cost\n$5.00\nTotal\n$32.00\n\nTotal including tax"
+      }
+    },
+    {
+      "attempt": 2,
+      "addressBefore": {
+        "shipping": "Home",
+        "invoice": "Office",
+        "sameAddress": false,
+        "summary": "Order summary\n\nHummingbird order-confirmation t-shirt\n\nSize: M Color: White\n\nQuantity: 1\n\n$27.00\n\nItems subtotal\n$27.00\nShipping cost\n$5.00\nTotal\n$32.00\n\nTotal including tax"
+      },
+      "addressAfter": {
+        "shipping": "Home",
+        "invoice": "Home",
+        "sameAddress": false,
+        "summary": "Order summary\n\nHummingbird order-confirmation t-shirt\n\nSize: M Color: White\n\nQuantity: 1\n\n$27.00\n\nItems subtotal\n$27.00\nShipping cost\n$5.00\nTotal\n$32.00\n\nTotal including tax"
+      }
+    }
+  ]
+}
