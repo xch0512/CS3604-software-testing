@@ -1,0 +1,52 @@
+{
+  "appCommit": "cfacdb1322043bbd3b34b90ac74ad65fef9595c7",
+  "run": "ctrip-return-date-team11-20261203-184102-402771",
+  "browser": "Chrome/158.0.8127.88",
+  "app": "http://127.0.0.1:4313",
+  "attempts": [
+    {
+      "attempt": 1,
+      "before": {
+        "depart": "2026-07-21",
+        "returnDate": "2026-07-25",
+        "duration": "4 days",
+        "roundTrip": true
+      },
+      "after": {
+        "depart": "2026-07-26",
+        "returnDate": "2026-07-25",
+        "duration": "-1 days",
+        "roundTrip": true
+      },
+      "sameInvalidDateDisabledInReturnCalendar": true,
+      "correctedReturn": {
+        "depart": "2026-07-26",
+        "returnDate": "2026-07-27",
+        "duration": "1 days",
+        "roundTrip": true
+      }
+    },
+    {
+      "attempt": 2,
+      "before": {
+        "depart": "2026-07-21",
+        "returnDate": "2026-07-25",
+        "duration": "4 days",
+        "roundTrip": true
+      },
+      "after": {
+        "depart": "2026-07-26",
+        "returnDate": "2026-07-25",
+        "duration": "-1 days",
+        "roundTrip": true
+      },
+      "sameInvalidDateDisabledInReturnCalendar": true,
+      "correctedReturn": {
+        "depart": "2026-07-26",
+        "returnDate": "2026-07-27",
+        "duration": "1 days",
+        "roundTrip": true
+      }
+    }
+  ]
+}
